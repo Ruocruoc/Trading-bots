@@ -1,6 +1,8 @@
 # Kế hoạch nghiên cứu Crypto Perp 1D
 
-Nhóm gồm hai sinh viên Fintech, dự kiến làm từ 30/11/2026 đến 21/02/2027. Mỗi thành viên dành khoảng 7 giờ mỗi tuần, tương đương 168 giờ công cho cả nhóm.
+Nhóm gồm hai sinh viên Fintech, dự kiến làm từ 04/01/2027 đến 28/03/2027. Mỗi thành viên dành khoảng 7 giờ mỗi tuần, tương đương 168 giờ công cho cả nhóm.
+
+Lịch được dời sang tháng 01/2027 để hai thành viên tập trung thi học kỳ trong tháng 12/2026.
 
 [Checklist, deadline và đầu ra theo tuần](CHECKLIST_DEADLINE.md)
 
